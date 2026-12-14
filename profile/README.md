@@ -1,39 +1,36 @@
-<h1 align="center">🛡️ ZerForge</h1>
-<p align="center">
-  <i>Independent open-source organization focused on AI research, cybersecurity, privacy, and secure software engineering.</i>
-</p>
+# ZerForge
 
-<p align="center">
-  <a href="https://github.com/zerforge/Aegis-Core">
-    <img src="https://img.shields.io/badge/Core_Project-Aegis--Core-blue?style=for-the-badge&logo=github" alt="Aegis-Core" />
-  </a>
-  <a href="https://huggingface.co/Zer-project">
-    <img src="https://img.shields.io/badge/Hugging%20Face-Zer--project-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  </a>
-</p>
+Independent open-source organization focused on reproducible AI research, defensive cybersecurity tooling, and secure software engineering.
+
+Maintained by [Zerkoth / Zer-project](https://github.com/Zer-project).
 
 ---
 
-### 🚀 Our Mission
-At **ZerForge**, we believe in **Foundation-First Engineering**. We build transparent, safe, and reproducible systems from scratch. Our primary focus is on developing secure AI models and defensive cybersecurity tools.
+## Focus Areas
+- **Secure AI & LLM Research:** Safety-aware model development, transparent evaluation, and red-teaming datasets.
+- **Defensive & Offensive Tooling:** Access-controlled infrastructure and testing utilities with least-privilege design.
+- **Reproducibility:** Foundation-first engineering with auditable evaluation pipelines.
 
-### 🌟 Featured Project
-**[Aegis-Core](https://github.com/zerforge/Aegis-Core)**
-An experimental open-source LLM project dedicated to Cyber Security & Red Teaming (Aegis-Sec). Built with a rigorous focus on data integrity, transparent evaluation, and safety-aware development.
+## Projects
 
-### 🧩 Our Ecosystem
-- **Secure MCP Server**: Security-focused Model Context Protocol infrastructure for AI agent workflows.
-- **Security Tools**: A collection of custom scripts and utilities for offensive/defensive security testing.
+### Organization Repositories
+- **[Aegis-Core](https://github.com/zerforge/Aegis-Core)** — Experimental open-source LLM project for Cybersecurity & Red Teaming (Qwen3-8B QLoRA fine-tuning).  
+  `Python` · `PyTorch` · `Hugging Face` · *Active Research*
 
-### 💻 Tech Stack
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</p>
+### Ecosystem (Maintained under [Zer-project](https://github.com/Zer-project))
+- **[secure-mcp-server](https://github.com/Zer-project/secure-mcp-server)** — Security-focused MCP server for Kali Linux with OAuth 2.0, TLS, strict tool allowlisting, and least-privilege access control.  
+  `Python` · `OAuth 2.0` · `TLS` · *Experimental*
+- **[security-tools](https://github.com/Zer-project/security-tools)** — Custom utilities for offensive and defensive security testing.  
+  `Python` · `Linux` · *Maintained*
 
----
-<p align="center">
-  <i>"Building from scratch, learning through experimentation."</i>
-</p>
+## Tech Stack
+- **Languages:** Python, Bash
+- **AI / ML:** PyTorch, Hugging Face, QLoRA, Kaggle
+- **Security:** Linux, Offensive Security Tooling, MCP, OAuth 2.0, TLS
+- **Infrastructure / VCS:** Git, GitHub
+
+## Contact & Links
+- **Maintainer Profile:** [github.com/Zer-project](https://github.com/Zer-project)
+- **Hugging Face:** [huggingface.co/Zer-project](https://huggingface.co/Zer-project)
+- **X:** [@Zer_security](https://x.com/Zer_security)
+- **ORCID:** [0009-0007-5902-548X](https://orcid.org/0009-0007-5902-548X)
